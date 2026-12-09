@@ -48,7 +48,7 @@ class SafeCookieJarContainer : CookieJarContainer {
     }
     return cookies.filter {
       try {
-        Headers.Builder().add(it.name(), it.value())
+        Headers.Builder().add(it.name, it.value)
         true
       } catch (_: IllegalArgumentException) {
         false

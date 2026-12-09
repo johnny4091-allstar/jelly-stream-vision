@@ -114,7 +114,8 @@
           ]
         }
       ],
-      "expo-background-task"
+      "expo-background-task",
+      "./plugins/withCrashReporter"
     ],
     "scheme": "newshammer"
   }
